@@ -1,6 +1,8 @@
 
 # Starfield Starsystem Shuffler/Randomizer
 
+![random](randomization_example.png)
+
 *Was made with human love and a lot of coffee!*
 
 A Synthesis patcher for:
@@ -9,6 +11,9 @@ A Synthesis patcher for:
 
 ## Features
 - Simple multi-threading for speed
+
+## Disclaimer
+The approach itself - randomizing star systems and overriding a lot of stars and planets, can lead to bugs, whic hare sometimes ugly. Use with caution and make backups. It is not recommended to use the patcher on a save you love.
 
 # User Settings
 
