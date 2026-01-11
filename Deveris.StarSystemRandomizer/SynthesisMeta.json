@@ -1,0 +1,13 @@
+{
+  "Nickname": "",
+  "Visibility": "Visible",
+  "OneLineDescription": "Randomize Stars",
+  "LongDescription": "Randomize Stars",
+  "PreferredAutoVersioning": "Default",
+  "RequiredMods": [
+    "Starfield.esm"
+  ],
+  "TargetedReleases": [
+    "Starfield"
+  ]
+}
